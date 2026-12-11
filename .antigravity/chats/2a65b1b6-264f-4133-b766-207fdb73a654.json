@@ -3,6 +3,67 @@
   "name": "hey",
   "createdAt": "2026-12-11T14:56:35.941Z",
   "filename": "2a65b1b6-264f-4133-b766-207fdb73a654.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "b8b88421-f36b-4882-a303-2838222ceaa4",
+      "role": "user",
+      "content": "hi",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-11T14:57:07.042Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "15a47e00-2d32-402d-8288-ce306177d37e",
+      "role": "agent",
+      "content": "Hi! How can I help you today?",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "b8b88421-f36b-4882-a303-2838222ceaa4",
+      "created_at": "2026-12-11T14:57:10.572Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "3b70db30-ff53-4fc6-b331-6e9ced6db153",
+      "role": "user",
+      "content": "which model?",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-11T14:57:37.697Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "4cf2e9e2-ad9e-4c40-bc24-bd9da87d29c8",
+      "role": "agent",
+      "content": "I'm running on **Gemini 4 Hydrogen (High)**.",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "3b70db30-ff53-4fc6-b331-6e9ced6db153",
+      "created_at": "2026-12-11T14:57:42.142Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "0db6d820-e3f8-402e-81a3-4ef591445585",
+      "role": "user",
+      "content": "give me a website interface.",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-11T14:58:13.179Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
